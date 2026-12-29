@@ -1,0 +1,402 @@
+[
+  {
+    "trial": "t10-1005__HmVWA6d",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.851,
+    "meets_spec": true,
+    "task_id": "T10_1005",
+    "tool_calls": 38,
+    "valid": true
+  },
+  {
+    "trial": "t10-1007__YgZYn6d",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.852,
+    "meets_spec": true,
+    "task_id": "T10_1007",
+    "tool_calls": 38,
+    "valid": true
+  },
+  {
+    "trial": "t10-1010__UfQ9xEX",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.849,
+    "meets_spec": true,
+    "task_id": "T10_1010",
+    "tool_calls": 38,
+    "valid": true
+  },
+  {
+    "trial": "t10-1014__m6aRnH8",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.544,
+    "meets_spec": true,
+    "task_id": "T10_1014",
+    "tool_calls": 35,
+    "valid": true
+  },
+  {
+    "trial": "t10-1017__LBCAYSa",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.498,
+    "meets_spec": true,
+    "task_id": "T10_1017",
+    "tool_calls": 29,
+    "valid": true
+  },
+  {
+    "trial": "t10-1024__8j3CuAo",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.466,
+    "meets_spec": true,
+    "task_id": "T10_1024",
+    "tool_calls": 32,
+    "valid": true
+  },
+  {
+    "trial": "t10-1028__TrRaxv6",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.543,
+    "meets_spec": true,
+    "task_id": "T10_1028",
+    "tool_calls": 32,
+    "valid": true
+  },
+  {
+    "trial": "t10-1033__oZA2EgT",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.601,
+    "meets_spec": true,
+    "task_id": "T10_1033",
+    "tool_calls": 35,
+    "valid": true
+  },
+  {
+    "trial": "t10-1035__5s6UpSh",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.467,
+    "meets_spec": true,
+    "task_id": "T10_1035",
+    "tool_calls": 32,
+    "valid": true
+  },
+  {
+    "trial": "t10-1038__Z3RVLZA",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.83,
+    "meets_spec": true,
+    "task_id": "T10_1038",
+    "tool_calls": 35,
+    "valid": true
+  },
+  {
+    "trial": "t10-1039__BeSacML",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.904,
+    "meets_spec": true,
+    "task_id": "T10_1039",
+    "tool_calls": 35,
+    "valid": true
+  },
+  {
+    "trial": "t10-1040__2i6At6D",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.476,
+    "meets_spec": true,
+    "task_id": "T10_1040",
+    "tool_calls": 29,
+    "valid": true
+  },
+  {
+    "trial": "t10-1045__pDDph5L",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.905,
+    "meets_spec": true,
+    "task_id": "T10_1045",
+    "tool_calls": 35,
+    "valid": true
+  },
+  {
+    "trial": "t10-1048__iJmBQ3P",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.526,
+    "meets_spec": true,
+    "task_id": "T10_1048",
+    "tool_calls": 32,
+    "valid": true
+  },
+  {
+    "trial": "t10-1049__pbWYgTU",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.873,
+    "meets_spec": true,
+    "task_id": "T10_1049",
+    "tool_calls": 38,
+    "valid": true
+  },
+  {
+    "trial": "t10-1050__DYamDnZ",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 3.426,
+    "meets_spec": true,
+    "task_id": "T10_1050",
+    "tool_calls": 29,
+    "valid": true
+  },
+  {
+    "trial": "t19-1903__i6EdraH",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.456,
+    "meets_spec": true,
+    "task_id": "T19_1903",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1904__Bmesaqk",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.441,
+    "meets_spec": true,
+    "task_id": "T19_1904",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1905__ZWxWMnx",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.452,
+    "meets_spec": true,
+    "task_id": "T19_1905",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1910__K2gXTPB",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.43,
+    "meets_spec": true,
+    "task_id": "T19_1910",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1915__KApJ6Ly",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.428,
+    "meets_spec": true,
+    "task_id": "T19_1915",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1916__87ZvBss",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.456,
+    "meets_spec": true,
+    "task_id": "T19_1916",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1917__g9vzM7D",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.447,
+    "meets_spec": true,
+    "task_id": "T19_1917",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1920__XAhCTv3",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.442,
+    "meets_spec": true,
+    "task_id": "T19_1920",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1930__R6UzAvq",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.456,
+    "meets_spec": true,
+    "task_id": "T19_1930",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1931__senwRV2",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.456,
+    "meets_spec": true,
+    "task_id": "T19_1931",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1936__vfmW9dN",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.418,
+    "meets_spec": true,
+    "task_id": "T19_1936",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1942__jbChrMn",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.407,
+    "meets_spec": true,
+    "task_id": "T19_1942",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1944__VSgagP2",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.415,
+    "meets_spec": true,
+    "task_id": "T19_1944",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1954__2XkMgZV",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.42,
+    "meets_spec": true,
+    "task_id": "T19_1954",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1960__QvCceK8",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.407,
+    "meets_spec": true,
+    "task_id": "T19_1960",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t19-1961__rbnGoF7",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 1.449,
+    "meets_spec": true,
+    "task_id": "T19_1961",
+    "tool_calls": 42,
+    "valid": true
+  },
+  {
+    "trial": "t7-710__sXJm5XM",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 4.6,
+    "meets_spec": true,
+    "task_id": "T7_710",
+    "tool_calls": 12,
+    "valid": true
+  },
+  {
+    "trial": "t7-741__MHuYYKC",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 4.6,
+    "meets_spec": true,
+    "task_id": "T7_741",
+    "tool_calls": 12,
+    "valid": true
+  },
+  {
+    "trial": "t7-744__iNnAk7t",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 4.6,
+    "meets_spec": true,
+    "task_id": "T7_744",
+    "tool_calls": 12,
+    "valid": true
+  },
+  {
+    "trial": "t7-750__SA9HPmF",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 4.6,
+    "meets_spec": true,
+    "task_id": "T7_750",
+    "tool_calls": 12,
+    "valid": true
+  },
+  {
+    "trial": "t8-827__FtcLW2k",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 2.0,
+    "meets_spec": true,
+    "task_id": "T8_827",
+    "tool_calls": 5,
+    "valid": true
+  },
+  {
+    "trial": "t8-839__ZxhvSgW",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 2.0,
+    "meets_spec": true,
+    "task_id": "T8_839",
+    "tool_calls": 5,
+    "valid": true
+  },
+  {
+    "trial": "t8-840__MNfpn4N",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 2.0,
+    "meets_spec": true,
+    "task_id": "T8_840",
+    "tool_calls": 5,
+    "valid": true
+  },
+  {
+    "trial": "t8-841__m8rcawi",
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 2.0,
+    "meets_spec": true,
+    "task_id": "T8_841",
+    "tool_calls": 5,
+    "valid": true
+  }
+]

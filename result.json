@@ -1,0 +1,78 @@
+{
+    "id": "df0728ab-a69d-4a12-aa53-f03896b80b48",
+    "started_at": "2026-12-29T21:54:02.937876",
+    "updated_at": "2026-12-29T21:58:00.484769",
+    "finished_at": "2026-12-29T21:58:00.484769",
+    "n_total_trials": 40,
+    "stats": {
+        "n_completed_trials": 40,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__opticslab": {
+                "n_trials": 40,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "t19-1917__g9vzM7D",
+                            "t19-1910__K2gXTPB",
+                            "t10-1007__YgZYn6d",
+                            "t10-1038__Z3RVLZA",
+                            "t19-1944__VSgagP2",
+                            "t19-1916__87ZvBss",
+                            "t19-1920__XAhCTv3",
+                            "t19-1942__jbChrMn",
+                            "t10-1039__BeSacML",
+                            "t7-750__SA9HPmF",
+                            "t7-710__sXJm5XM",
+                            "t7-744__iNnAk7t",
+                            "t10-1024__8j3CuAo",
+                            "t19-1960__QvCceK8",
+                            "t19-1905__ZWxWMnx",
+                            "t10-1048__iJmBQ3P",
+                            "t10-1014__m6aRnH8",
+                            "t19-1961__rbnGoF7",
+                            "t10-1049__pbWYgTU",
+                            "t10-1040__2i6At6D",
+                            "t19-1903__i6EdraH",
+                            "t8-827__FtcLW2k",
+                            "t19-1904__Bmesaqk",
+                            "t10-1035__5s6UpSh",
+                            "t8-839__ZxhvSgW",
+                            "t10-1050__DYamDnZ",
+                            "t10-1033__oZA2EgT",
+                            "t10-1005__HmVWA6d",
+                            "t19-1915__KApJ6Ly",
+                            "t7-741__MHuYYKC",
+                            "t10-1045__pDDph5L",
+                            "t19-1930__R6UzAvq",
+                            "t8-840__MNfpn4N",
+                            "t19-1936__vfmW9dN",
+                            "t19-1931__senwRV2",
+                            "t19-1954__2XkMgZV",
+                            "t10-1028__TrRaxv6",
+                            "t10-1017__LBCAYSa",
+                            "t10-1010__UfQ9xEX",
+                            "t8-841__m8rcawi"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}
