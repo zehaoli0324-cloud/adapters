@@ -1,16 +1,24 @@
 {
-  "adapter_commit": "699224f8b4ddef620f65dc1fa798d6a92bacff93",
+  "adapter_commit": "168afa7aae43636092edf3fd82aa06ff75db4085",
   "upstream": "qhjqhj00/OpticsLab@ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
   "harbor": "0.23.0",
   "docker": "29.8.0 linux/arm64",
   "platform": "Docker Compose v5.5.1",
   "build": "Offline source archive and Linux cp313 wheels checked against adapter pins",
-  "oracle": "harbor run -p opticslab -a oracle -n 3 -o jobs --job-name opticslab-oracle",
-  "negative": "harbor run -p quick -a nop -n 2 -o jobs --job-name negative",
+  "oracle": "harbor run -p datasets/opticslab -a oracle -n 3 -o jobs --job-name revised-oracle",
+  "negative": "harbor run -p negative -a nop -n 2 -o jobs --job-name revised-nop",
   "negative_ids": [
-    "T7_710",
-    "T10_1005"
+    "t7-01",
+    "t10-01"
   ],
   "capture": "Final terminal frames from termtosvg recordings. The oracle cast is included.",
-  "scope": "Four complete topics. Reference solutions only. No model parity runs."
+  "scope": "All 40 oracles and two no-op controls on Harbor 0.23.0. Offline protocol checks only, no model results.",
+  "checks": {
+    "unit_tests_passed": 9,
+    "harbor_contract_passed": 30,
+    "harbor_contract_warnings": 6,
+    "repeat_generation_identical": 40,
+    "parity_subset_identical": 10,
+    "verifier_permissions": "Inside a standalone offline Linux container, UID 1000 no longer had write permission on the verifier directory after verification (root:root, 0755)."
+  }
 }

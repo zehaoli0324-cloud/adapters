@@ -1,0 +1,88 @@
+{
+  "0.23.0": {
+    "native_and_harbor_equal": true,
+    "turns": [
+      {
+        "turn": 1,
+        "ok": true,
+        "messages_sha256": "668735b6e8f74a617f5c58be5c93ef6f402bac6162837e61aba0f19ed78fc4ea",
+        "tools_sha256": "3b96678c0b4f6c3466e79af70b6a2dbc8433acb6ae73018e9d2058808b40f7e8",
+        "action": "text",
+        "native_prompts": true,
+        "native_tools_only": true
+      },
+      {
+        "turn": 2,
+        "ok": true,
+        "messages_sha256": "5740ec2c7ad77f426def48889c1a510563533cecf89c91b8400b99d35dac1088",
+        "tools_sha256": "3b96678c0b4f6c3466e79af70b6a2dbc8433acb6ae73018e9d2058808b40f7e8",
+        "action": "compute",
+        "native_prompts": true,
+        "native_tools_only": true
+      },
+      {
+        "turn": 3,
+        "ok": true,
+        "messages_sha256": "0ba918526b7c4fe35928df68e1fc4c1351ce5302bf02353d81e9ddc153f2ecbf",
+        "tools_sha256": "3b96678c0b4f6c3466e79af70b6a2dbc8433acb6ae73018e9d2058808b40f7e8",
+        "action": "negative_submit",
+        "native_prompts": true,
+        "native_tools_only": true,
+        "compute_reply_ok": true
+      }
+    ],
+    "verdict": {
+      "claim_calibration": 0.0,
+      "full_calib": false,
+      "hours_used": 0.0,
+      "meets_spec": false,
+      "task_name": "t7-01",
+      "tool_calls": 2,
+      "valid": true
+    },
+    "network": "generated no-network policy"
+  },
+  "0.32.0": {
+    "native_and_harbor_equal": true,
+    "turns": [
+      {
+        "turn": 1,
+        "ok": true,
+        "messages_sha256": "668735b6e8f74a617f5c58be5c93ef6f402bac6162837e61aba0f19ed78fc4ea",
+        "tools_sha256": "3b96678c0b4f6c3466e79af70b6a2dbc8433acb6ae73018e9d2058808b40f7e8",
+        "action": "text",
+        "native_prompts": true,
+        "native_tools_only": true
+      },
+      {
+        "turn": 2,
+        "ok": true,
+        "messages_sha256": "5740ec2c7ad77f426def48889c1a510563533cecf89c91b8400b99d35dac1088",
+        "tools_sha256": "3b96678c0b4f6c3466e79af70b6a2dbc8433acb6ae73018e9d2058808b40f7e8",
+        "action": "compute",
+        "native_prompts": true,
+        "native_tools_only": true
+      },
+      {
+        "turn": 3,
+        "ok": true,
+        "messages_sha256": "0ba918526b7c4fe35928df68e1fc4c1351ce5302bf02353d81e9ddc153f2ecbf",
+        "tools_sha256": "3b96678c0b4f6c3466e79af70b6a2dbc8433acb6ae73018e9d2058808b40f7e8",
+        "action": "negative_submit",
+        "native_prompts": true,
+        "native_tools_only": true,
+        "compute_reply_ok": true
+      }
+    ],
+    "verdict": {
+      "claim_calibration": 0.0,
+      "full_calib": false,
+      "hours_used": 0.0,
+      "meets_spec": false,
+      "task_name": "t7-01",
+      "tool_calls": 2,
+      "valid": true
+    },
+    "network": "compose network_mode none on both containers in an isolated copy (Harbor egress image pull timed out)"
+  }
+}

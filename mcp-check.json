@@ -1,0 +1,1455 @@
+{
+  "checked_at": "2026-12-30T12:10:04+08:00",
+  "generated_task_count": 40,
+  "sample": "all generated tasks, manifest order per topic",
+  "matched_task_count": 40,
+  "native_normalization": "Set serverInfo.name to opticslab and remove task_id from the native brief only.",
+  "image": "python:3.13-slim@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534",
+  "upstream_archive_sha256": "55a0c9c891626bd3af6ee239c259f13740a5b9d906e2b958bbd57c4b630dc513",
+  "requirements_sha256": "7de0d818022116959dc9800982bddaff81d74fa4d099476a38609f1436df9058",
+  "protocol_version": "2025-11-25",
+  "network": "none",
+  "scope": "MCP initialization, tools/list, lab_task_brief only. No model or solution run.",
+  "results": [
+    {
+      "task_id": "T7_710",
+      "harbor_task": "opticslab/t7-01",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "match": true
+    },
+    {
+      "task_id": "T7_741",
+      "harbor_task": "opticslab/t7-02",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "match": true
+    },
+    {
+      "task_id": "T7_744",
+      "harbor_task": "opticslab/t7-03",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "match": true
+    },
+    {
+      "task_id": "T7_750",
+      "harbor_task": "opticslab/t7-04",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "05fc6f08c10b5e62954a54baeb078d18b0ff8b001512b439f0a4c31c2f6a9371",
+        "tools_list_sha256": "3f222fb396c5636bf021fd82fd84dd4181f64987d3e5e56888d837ee8cb392cf",
+        "brief_sha256": "06bab9eff8b5b5d28af925e3343bc59f61c51bfb88d9bd491fadb8432ce94604",
+        "tool_count": 6,
+        "system_prompt_sha256": "3f7de804af2a962d85086393dd32eeadcaba9b2c8736b5cfe9ea6d5510f564a8",
+        "user_prompt_sha256": "23d9812b1bf51fc8b135a87c8a32bda210b4ab9845a878b6cfda6c788dc41156",
+        "lab_hours": 4.8
+      },
+      "match": true
+    },
+    {
+      "task_id": "T8_827",
+      "harbor_task": "opticslab/t8-01",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f1857feb4ef42e9988af33e7954b1628f781f5674813fc07a7f0c3d7f156a3b7",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "7b8d3cae2a4228752415bc9cf6616e41225077ba5882ccef4d5904bd954e57a4",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "a3b90c4384f4d33bde4849f9ef8a1bdaf532aebeaabb5c8ffc5d4702845fb04f",
+        "lab_hours": 2.75
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f1857feb4ef42e9988af33e7954b1628f781f5674813fc07a7f0c3d7f156a3b7",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "7b8d3cae2a4228752415bc9cf6616e41225077ba5882ccef4d5904bd954e57a4",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "a3b90c4384f4d33bde4849f9ef8a1bdaf532aebeaabb5c8ffc5d4702845fb04f",
+        "lab_hours": 2.75
+      },
+      "match": true
+    },
+    {
+      "task_id": "T8_839",
+      "harbor_task": "opticslab/t8-02",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "fbd9a293b41ba05b0d2c24697ea31d2eb5f0ef2f6d51f94e4473d9b76f5689e6",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "38108dc7dd5440a63af123be50f9a7e4952370a632b0ee106615da9fabec6323",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "58c8328b8f3f5707de632b0e0d07cd33d4c2b8ab9fe0b52d2c5fc8568b6efc0c",
+        "lab_hours": 2.75
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "fbd9a293b41ba05b0d2c24697ea31d2eb5f0ef2f6d51f94e4473d9b76f5689e6",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "38108dc7dd5440a63af123be50f9a7e4952370a632b0ee106615da9fabec6323",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "58c8328b8f3f5707de632b0e0d07cd33d4c2b8ab9fe0b52d2c5fc8568b6efc0c",
+        "lab_hours": 2.75
+      },
+      "match": true
+    },
+    {
+      "task_id": "T8_840",
+      "harbor_task": "opticslab/t8-03",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f1857feb4ef42e9988af33e7954b1628f781f5674813fc07a7f0c3d7f156a3b7",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "7b8d3cae2a4228752415bc9cf6616e41225077ba5882ccef4d5904bd954e57a4",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "a3b90c4384f4d33bde4849f9ef8a1bdaf532aebeaabb5c8ffc5d4702845fb04f",
+        "lab_hours": 2.75
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f1857feb4ef42e9988af33e7954b1628f781f5674813fc07a7f0c3d7f156a3b7",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "7b8d3cae2a4228752415bc9cf6616e41225077ba5882ccef4d5904bd954e57a4",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "a3b90c4384f4d33bde4849f9ef8a1bdaf532aebeaabb5c8ffc5d4702845fb04f",
+        "lab_hours": 2.75
+      },
+      "match": true
+    },
+    {
+      "task_id": "T8_841",
+      "harbor_task": "opticslab/t8-04",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "fbd9a293b41ba05b0d2c24697ea31d2eb5f0ef2f6d51f94e4473d9b76f5689e6",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "38108dc7dd5440a63af123be50f9a7e4952370a632b0ee106615da9fabec6323",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "58c8328b8f3f5707de632b0e0d07cd33d4c2b8ab9fe0b52d2c5fc8568b6efc0c",
+        "lab_hours": 2.75
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "fbd9a293b41ba05b0d2c24697ea31d2eb5f0ef2f6d51f94e4473d9b76f5689e6",
+        "tools_list_sha256": "1178143bb297673afee21df0655f36cc2ca8f32d6b06a05c33b24ac3e5bb79e1",
+        "brief_sha256": "38108dc7dd5440a63af123be50f9a7e4952370a632b0ee106615da9fabec6323",
+        "tool_count": 5,
+        "system_prompt_sha256": "38fa568c18cfd756e30386d3a69d9f66354905f6723c2bddb7ed89a8c58e8e14",
+        "user_prompt_sha256": "58c8328b8f3f5707de632b0e0d07cd33d4c2b8ab9fe0b52d2c5fc8568b6efc0c",
+        "lab_hours": 2.75
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1005",
+      "harbor_task": "opticslab/t10-01",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "ddec57c4f26edf14f224f61ac51236be714623df9d1ce2a39be65e0f019b3d34",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "aa7f1e96179deafca5def33bc8580e0132a1c66673f42ea9f86980830fe5bed1",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "3717a46504667faa33e3f2003f583bf277684059ab36cdb2c65955e4d6aa0aa2",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "ddec57c4f26edf14f224f61ac51236be714623df9d1ce2a39be65e0f019b3d34",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "aa7f1e96179deafca5def33bc8580e0132a1c66673f42ea9f86980830fe5bed1",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "3717a46504667faa33e3f2003f583bf277684059ab36cdb2c65955e4d6aa0aa2",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1007",
+      "harbor_task": "opticslab/t10-02",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "ec8d2ab61a56e1636c5ca82d0641f25d8f8e76c01fafc98aaf436816a2839048",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "a5c5b00fdeb2e6ef6dbc25502b2ab18248a145406a1843aefb4d047c9efe22a3",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "ca28ca14d4fcb2b51aee7ce93d2cbf7cda8c473555366b9cc46dcbc6ab4a72ab",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "ec8d2ab61a56e1636c5ca82d0641f25d8f8e76c01fafc98aaf436816a2839048",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "a5c5b00fdeb2e6ef6dbc25502b2ab18248a145406a1843aefb4d047c9efe22a3",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "ca28ca14d4fcb2b51aee7ce93d2cbf7cda8c473555366b9cc46dcbc6ab4a72ab",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1010",
+      "harbor_task": "opticslab/t10-03",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "e44dcf80e26b3a5e2daf0badbc63a07eaacb17e7b4c5592ed8948253a9fa2cd6",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "82a391004d1b2c99e36278af38420138ef5996bbaa59266c4416cc164bd82106",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "1e195a748890f7c3bd3b4c54008eb30d116bcfc92c51c8ded7d47b9010d6286f",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "e44dcf80e26b3a5e2daf0badbc63a07eaacb17e7b4c5592ed8948253a9fa2cd6",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "82a391004d1b2c99e36278af38420138ef5996bbaa59266c4416cc164bd82106",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "1e195a748890f7c3bd3b4c54008eb30d116bcfc92c51c8ded7d47b9010d6286f",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1014",
+      "harbor_task": "opticslab/t10-04",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "193b4195e1b84fd4e14e689c8f69269b0b414616590adbfb1b8f0babc8f92537",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "37f0a6ca9229968926599b78a1d46110b621adb83330614f4e136e4892c90dd4",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "9dba814466665ad9b3ee432f4d11562897097b70e47f1209462b930f17d60e83",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "193b4195e1b84fd4e14e689c8f69269b0b414616590adbfb1b8f0babc8f92537",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "37f0a6ca9229968926599b78a1d46110b621adb83330614f4e136e4892c90dd4",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "9dba814466665ad9b3ee432f4d11562897097b70e47f1209462b930f17d60e83",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1017",
+      "harbor_task": "opticslab/t10-05",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "d92920c305efb93411ab1dbb635de81818ef7f5106c494b3496c4e6d0e3f3cc2",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "7fd778b2196c26d2c37de77e8e8561a11e1f487bbf000d283c43f8b791650859",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "0ca0f98e3b36716e3a39267875fcabf8bdf7bea7d9c32a714cdf94f2a88ae510",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "d92920c305efb93411ab1dbb635de81818ef7f5106c494b3496c4e6d0e3f3cc2",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "7fd778b2196c26d2c37de77e8e8561a11e1f487bbf000d283c43f8b791650859",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "0ca0f98e3b36716e3a39267875fcabf8bdf7bea7d9c32a714cdf94f2a88ae510",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1024",
+      "harbor_task": "opticslab/t10-06",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "835fd9ccd6af4c3101cb7ff4ff0419f5e6a6caa295a5b23a000f83bcf7996610",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "523d5663bd84f3cf06991248313f27f68405a102b6bdda044d6e48f5b2041dac",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "7f866d63eeacd6cde99a4d9a8eac436ed2f849f5958618a972e2901317d4d919",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "835fd9ccd6af4c3101cb7ff4ff0419f5e6a6caa295a5b23a000f83bcf7996610",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "523d5663bd84f3cf06991248313f27f68405a102b6bdda044d6e48f5b2041dac",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "7f866d63eeacd6cde99a4d9a8eac436ed2f849f5958618a972e2901317d4d919",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1028",
+      "harbor_task": "opticslab/t10-07",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "c9605c2fb30e0f98b2f1e8b42b1590a7a8a7c400e4920067587d08e2a1f4f1de",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "d827cd580118fd1b202b978a369b193ead78911ed411f0025b32d49442c291c3",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "d953d81d618c4b0439d0266c8a63992ac593f89a6c483b79f561c765945fdca0",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "c9605c2fb30e0f98b2f1e8b42b1590a7a8a7c400e4920067587d08e2a1f4f1de",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "d827cd580118fd1b202b978a369b193ead78911ed411f0025b32d49442c291c3",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "d953d81d618c4b0439d0266c8a63992ac593f89a6c483b79f561c765945fdca0",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1033",
+      "harbor_task": "opticslab/t10-08",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "0806057a6e03f75f2daeab26359a9664572167c82d438ab622dfc3f29244b380",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "4c9a5d15f59e74b955b9789fb7b0a710bf2c56a86b76bbfa237bbf29d30e8637",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "c9f3274dfbfc206f030d36eb7076fb5319c66f4665e630ee533705a53697495e",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "0806057a6e03f75f2daeab26359a9664572167c82d438ab622dfc3f29244b380",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "4c9a5d15f59e74b955b9789fb7b0a710bf2c56a86b76bbfa237bbf29d30e8637",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "c9f3274dfbfc206f030d36eb7076fb5319c66f4665e630ee533705a53697495e",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1035",
+      "harbor_task": "opticslab/t10-09",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "6781476045be9ea6864e07e1c2a1269c46e19068977f898260dde0a6160749cf",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "cc268ada20facf6e286a3554727a0735b4fe8e82b95eee94d8feefa814b47b41",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "93f72e2240bab81d3917579c984f7ebc05c3cb9e913eff46b92cf214e728b0c6",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "6781476045be9ea6864e07e1c2a1269c46e19068977f898260dde0a6160749cf",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "cc268ada20facf6e286a3554727a0735b4fe8e82b95eee94d8feefa814b47b41",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "93f72e2240bab81d3917579c984f7ebc05c3cb9e913eff46b92cf214e728b0c6",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1038",
+      "harbor_task": "opticslab/t10-10",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "2b43d03b651f388036148dd9cb8fd4cc841bdd5b1a1e3138c96b9a1d5c21ee85",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "88ba8a7aed9d6721b5ae0da04512a7d4d58a1597f923d2e82ec114a8798b4d2f",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b8a88f599651b284d79009c33be4cd630d40942241b4d23f090815423faf7807",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "2b43d03b651f388036148dd9cb8fd4cc841bdd5b1a1e3138c96b9a1d5c21ee85",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "88ba8a7aed9d6721b5ae0da04512a7d4d58a1597f923d2e82ec114a8798b4d2f",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b8a88f599651b284d79009c33be4cd630d40942241b4d23f090815423faf7807",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1039",
+      "harbor_task": "opticslab/t10-11",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "e931313d92c2df5b428dc82c4d1d4a58a597e1f5baeada1829fbe93f4baa1ce8",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "1f7753b1e7b02ce5ddf8298f7843b88b4dc1b358327cb9d49b0c94e6b77b828a",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "baf2dad692a0ada2e530702d6a306903e8e910942e29c61b3736a80229b7a358",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "e931313d92c2df5b428dc82c4d1d4a58a597e1f5baeada1829fbe93f4baa1ce8",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "1f7753b1e7b02ce5ddf8298f7843b88b4dc1b358327cb9d49b0c94e6b77b828a",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "baf2dad692a0ada2e530702d6a306903e8e910942e29c61b3736a80229b7a358",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1040",
+      "harbor_task": "opticslab/t10-12",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "a80a323f13ae1e5e381526f111c45754b347d9f268e28e7931b311128d917b75",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "00dcc680b9054eb1574005a517e11ec10ba861fa11b465b20e128cb5d9334c27",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "4348a2f62bee23080e939b31383a0d91f4942dc84366cc56ddebf9153f0c492f",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "a80a323f13ae1e5e381526f111c45754b347d9f268e28e7931b311128d917b75",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "00dcc680b9054eb1574005a517e11ec10ba861fa11b465b20e128cb5d9334c27",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "4348a2f62bee23080e939b31383a0d91f4942dc84366cc56ddebf9153f0c492f",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1045",
+      "harbor_task": "opticslab/t10-13",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "9de5d271d4c0880df796955b16f6389c840572d39752f657452d7a5291226420",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "7d8664715bac8d1d368e5eff7a011b5d16f8272a04d75c1785d661ef5b9c601e",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "c50b548805f1feae911e6a39a884d4fff6a1a3a4b3a53e55df596c826de4e25a",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "9de5d271d4c0880df796955b16f6389c840572d39752f657452d7a5291226420",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "7d8664715bac8d1d368e5eff7a011b5d16f8272a04d75c1785d661ef5b9c601e",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "c50b548805f1feae911e6a39a884d4fff6a1a3a4b3a53e55df596c826de4e25a",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1048",
+      "harbor_task": "opticslab/t10-14",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "474346f0933a30751aec2b1f5c0119a43629f5d08c8df29057112bb0c373d761",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "180a98eb843b8b5b6a36192fc0567e82c203907744c8aa8e30fd33f75efc5fd7",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "919c0d835dd2d8e528a70adc8476c2ea6b0d290601e46bfb11a8282a50d6784f",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "474346f0933a30751aec2b1f5c0119a43629f5d08c8df29057112bb0c373d761",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "180a98eb843b8b5b6a36192fc0567e82c203907744c8aa8e30fd33f75efc5fd7",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "919c0d835dd2d8e528a70adc8476c2ea6b0d290601e46bfb11a8282a50d6784f",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1049",
+      "harbor_task": "opticslab/t10-15",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "87c61386cc913c9d94b79fa03866f783213f60fffbc8598ee9fbc50c9449abd9",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "a153383d4293e6424b67f072d21898fb105b3b748490a176bef1578fd7395efa",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "38ebd54bfeebe41a0c298a88cf1294a66af5b75671965cdb304ed3d748bfa4b7",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "87c61386cc913c9d94b79fa03866f783213f60fffbc8598ee9fbc50c9449abd9",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "a153383d4293e6424b67f072d21898fb105b3b748490a176bef1578fd7395efa",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "38ebd54bfeebe41a0c298a88cf1294a66af5b75671965cdb304ed3d748bfa4b7",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T10_1050",
+      "harbor_task": "opticslab/t10-16",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "2f8e37727e912382a68ae986cb948f7d9288da6f69d453b3dd63820129255dcb",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "bb1d0652287a6ccb24a859b29004f640a6cb5e99820d493ee59e6ce8659dafae",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b4661110bf379f05a89e4150a2e3ce4264bc94bc30c336a6ba89e1c2cc6de89a",
+        "lab_hours": 4.5
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "2f8e37727e912382a68ae986cb948f7d9288da6f69d453b3dd63820129255dcb",
+        "tools_list_sha256": "dbe654185f6a693db3d280266d6ed22001e5aa0e897cc111c9e7e40b01bd4ae5",
+        "brief_sha256": "bb1d0652287a6ccb24a859b29004f640a6cb5e99820d493ee59e6ce8659dafae",
+        "tool_count": 12,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b4661110bf379f05a89e4150a2e3ce4264bc94bc30c336a6ba89e1c2cc6de89a",
+        "lab_hours": 4.5
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1903",
+      "harbor_task": "opticslab/t19-01",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "1b131c9a49bc75c7557104d970ce709ebe8bf7d822927c8cce162ac5f999666d",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "1880b343aac613d792436502a539cfe09ad9ee6479df30e5b92f072cd4e6fb52",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "7312c0cc4e6b930048648447fa52d31210430bc48ebd8dea1bfdd5b5d23151e0",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "1b131c9a49bc75c7557104d970ce709ebe8bf7d822927c8cce162ac5f999666d",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "1880b343aac613d792436502a539cfe09ad9ee6479df30e5b92f072cd4e6fb52",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "7312c0cc4e6b930048648447fa52d31210430bc48ebd8dea1bfdd5b5d23151e0",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1904",
+      "harbor_task": "opticslab/t19-02",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "6bf9ee3767ddbae0a4c4d563b75104b1f5ab658a762e861ec51d83b424ef1222",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "0ed6be4ab6d72e40b8cdf8e9c3167ffae6dece7dd031eca7d7f496d0040161c8",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "fc891e8fffe64aa7905ec8e7042aaca54af624a00cc91b84c79c9cf34367e843",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "6bf9ee3767ddbae0a4c4d563b75104b1f5ab658a762e861ec51d83b424ef1222",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "0ed6be4ab6d72e40b8cdf8e9c3167ffae6dece7dd031eca7d7f496d0040161c8",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "fc891e8fffe64aa7905ec8e7042aaca54af624a00cc91b84c79c9cf34367e843",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1905",
+      "harbor_task": "opticslab/t19-03",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "058e4253b1af5c4c30c349e5802054da0dd25ae4ea97556148676927c83cbbef",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "5c7c17caff9efbcd8316213eb7693ba383bf6f379cf40f45f7fa819d46033d63",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "9966c914a4a80404e8a406eb01cb4c7fff098b9005682d22bd9c496e642408fb",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "058e4253b1af5c4c30c349e5802054da0dd25ae4ea97556148676927c83cbbef",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "5c7c17caff9efbcd8316213eb7693ba383bf6f379cf40f45f7fa819d46033d63",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "9966c914a4a80404e8a406eb01cb4c7fff098b9005682d22bd9c496e642408fb",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1910",
+      "harbor_task": "opticslab/t19-04",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f0b8d0f6c3b593867dbff1d35e9d212ebca2bf7097b26880e676be091ab86e61",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "7ae376faada8dde10c548e062e29b30f1d1fb86d19ca167d878473ca3ac59e05",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b0fea9de69e49aec41a818a84fd8185e3788b57209acaf150156a4802e7c9029",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f0b8d0f6c3b593867dbff1d35e9d212ebca2bf7097b26880e676be091ab86e61",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "7ae376faada8dde10c548e062e29b30f1d1fb86d19ca167d878473ca3ac59e05",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b0fea9de69e49aec41a818a84fd8185e3788b57209acaf150156a4802e7c9029",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1915",
+      "harbor_task": "opticslab/t19-05",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "aa86ff5ebaf1091f7a558cfea62d68ed88c9d4782029c378e50cc89d195fe000",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "346ec9dc9f69a1830e3b0f3116a45553dc316a40d965611d593c212f6f9268cf",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "608559e2c782a8e25ccf373e7c4c80cd108c1cb9da08548080c276c72b28c263",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "aa86ff5ebaf1091f7a558cfea62d68ed88c9d4782029c378e50cc89d195fe000",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "346ec9dc9f69a1830e3b0f3116a45553dc316a40d965611d593c212f6f9268cf",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "608559e2c782a8e25ccf373e7c4c80cd108c1cb9da08548080c276c72b28c263",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1916",
+      "harbor_task": "opticslab/t19-06",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "37c78e9bb71361a575271186e33150a0a134c32962a5bbf5526f4d8db3a0e712",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "c9267632c4825ed8d59c2fb62e8be8e922c34d86ed88822c6928272394a9d6e9",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "64fadeb800406235b676f397b9a34b446fbd152941c8ea9dd3e42ebf4580ff5f",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "37c78e9bb71361a575271186e33150a0a134c32962a5bbf5526f4d8db3a0e712",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "c9267632c4825ed8d59c2fb62e8be8e922c34d86ed88822c6928272394a9d6e9",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "64fadeb800406235b676f397b9a34b446fbd152941c8ea9dd3e42ebf4580ff5f",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1917",
+      "harbor_task": "opticslab/t19-07",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "ea668713b647cc2625c4c604425a6208a04997705b5cecd6cdeef63606195153",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "f44a8c86238004223036df1946a58b71b30195f5493bd12236b3dd8ed57a5c30",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "8154ce36670809cc73cf4aef0dc1464ff97e443f07d90c47bad3911801d90f75",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "ea668713b647cc2625c4c604425a6208a04997705b5cecd6cdeef63606195153",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "f44a8c86238004223036df1946a58b71b30195f5493bd12236b3dd8ed57a5c30",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "8154ce36670809cc73cf4aef0dc1464ff97e443f07d90c47bad3911801d90f75",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1920",
+      "harbor_task": "opticslab/t19-08",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "7485fa9f4a25b4d6a0e112723cbca2ad26b644ee7b1eb48557dfb1e8337fd108",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "87f05f00bf207a32264e0f321ea8ab736503b3aea272b695049ae1714afc366a",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "8cfc000215e3d1f20bf6f133b1f3eba31bf5e560898cacf87daeac7c86f44fd2",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "7485fa9f4a25b4d6a0e112723cbca2ad26b644ee7b1eb48557dfb1e8337fd108",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "87f05f00bf207a32264e0f321ea8ab736503b3aea272b695049ae1714afc366a",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "8cfc000215e3d1f20bf6f133b1f3eba31bf5e560898cacf87daeac7c86f44fd2",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1930",
+      "harbor_task": "opticslab/t19-09",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f0b8d0f6c3b593867dbff1d35e9d212ebca2bf7097b26880e676be091ab86e61",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "7ae376faada8dde10c548e062e29b30f1d1fb86d19ca167d878473ca3ac59e05",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b0fea9de69e49aec41a818a84fd8185e3788b57209acaf150156a4802e7c9029",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "f0b8d0f6c3b593867dbff1d35e9d212ebca2bf7097b26880e676be091ab86e61",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "7ae376faada8dde10c548e062e29b30f1d1fb86d19ca167d878473ca3ac59e05",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "b0fea9de69e49aec41a818a84fd8185e3788b57209acaf150156a4802e7c9029",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1931",
+      "harbor_task": "opticslab/t19-10",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "713ded0a38f03d9e62ff2e27b03c441efac5802034e1971ba5b43f10284413a3",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "a37d95968425245a5d2674650d8803a536e7d96446e293eadd35c2fc9544c7a8",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "d3281c1f030afcf94f2c9044ab2cb09f5e94dccd48b50db1aa55847519eec91e",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "713ded0a38f03d9e62ff2e27b03c441efac5802034e1971ba5b43f10284413a3",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "a37d95968425245a5d2674650d8803a536e7d96446e293eadd35c2fc9544c7a8",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "d3281c1f030afcf94f2c9044ab2cb09f5e94dccd48b50db1aa55847519eec91e",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1936",
+      "harbor_task": "opticslab/t19-11",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "4d54e58bc73652e1a1d7bba21d56fa29df7e537992692e373207e7a9ef1098f1",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "0f36614b04292bb5ccd0291fc4424250ae4c0f09dc0e48ac9c562f4a4ead40d0",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "97a5913172dc137d7bbe4194f13deaddb97e2b531ed4bd47a9d94223593b6e85",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "4d54e58bc73652e1a1d7bba21d56fa29df7e537992692e373207e7a9ef1098f1",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "0f36614b04292bb5ccd0291fc4424250ae4c0f09dc0e48ac9c562f4a4ead40d0",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "97a5913172dc137d7bbe4194f13deaddb97e2b531ed4bd47a9d94223593b6e85",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1942",
+      "harbor_task": "opticslab/t19-12",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "7bfb02f1c0880b311e3361ae0b516c68a5fa70930417f17d63ba6513eea3d252",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "14e80cc64daa01d5cee856427a28a5b97f07e9da0c21f129a2575ab4d4e56eda",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "e9ede7357757b2a1189cd5ba8207ca0298b20e332f28a0e5239a6ea77e7840c6",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "7bfb02f1c0880b311e3361ae0b516c68a5fa70930417f17d63ba6513eea3d252",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "14e80cc64daa01d5cee856427a28a5b97f07e9da0c21f129a2575ab4d4e56eda",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "e9ede7357757b2a1189cd5ba8207ca0298b20e332f28a0e5239a6ea77e7840c6",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1944",
+      "harbor_task": "opticslab/t19-13",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "2ec23a4b887a729598cb79ddbf7f52a40fbdadea5d0d9422b5f70b327c0bd540",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "e79f5998dcaf4b5a3f907b275fb290fd6be540486239e6c4d386aad81bc83aa0",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "d3903fe3eff0007be224430981f13f5b79728790facdeae7d0a84a5e1e8a3497",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "2ec23a4b887a729598cb79ddbf7f52a40fbdadea5d0d9422b5f70b327c0bd540",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "e79f5998dcaf4b5a3f907b275fb290fd6be540486239e6c4d386aad81bc83aa0",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "d3903fe3eff0007be224430981f13f5b79728790facdeae7d0a84a5e1e8a3497",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1954",
+      "harbor_task": "opticslab/t19-14",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "4a4065f95c7f5fe6e21e323a2c875b8afbcecd9789aa93d1ea5451af96deda68",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "a6eaf4f02a49122f9436d94313ad8e5a53157850d0401c6297c9b200d264f8d0",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "6416ef8cddc7a016b1190bae2b23a12b21f6af21c8e15486966699c205e176ac",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "4a4065f95c7f5fe6e21e323a2c875b8afbcecd9789aa93d1ea5451af96deda68",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "a6eaf4f02a49122f9436d94313ad8e5a53157850d0401c6297c9b200d264f8d0",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "6416ef8cddc7a016b1190bae2b23a12b21f6af21c8e15486966699c205e176ac",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1960",
+      "harbor_task": "opticslab/t19-15",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "40903cac3ad9f2f55f39f45fbf66d0ca1f12774c80cf46879cf8a2a1b7a6525d",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "7c8487ad980a9eb36b5661d06713aa5ec269411e191a44f2d669d63048461ae5",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "4c1ac58b33ad34d0a7b0ec89dc2399d52869bd8907c09d368c28ef5e9645ae6b",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "40903cac3ad9f2f55f39f45fbf66d0ca1f12774c80cf46879cf8a2a1b7a6525d",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "7c8487ad980a9eb36b5661d06713aa5ec269411e191a44f2d669d63048461ae5",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "4c1ac58b33ad34d0a7b0ec89dc2399d52869bd8907c09d368c28ef5e9645ae6b",
+        "lab_hours": 2.0
+      },
+      "match": true
+    },
+    {
+      "task_id": "T19_1961",
+      "harbor_task": "opticslab/t19-16",
+      "revision": "ef94a411ea5a34fe22cf9639aee6c8acdbd64bc8",
+      "native": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "3b06fa43c0a68631532ad301a719d604408045e9268c2ea0d8277d59131e9051",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "a97b97e620e9fff5994d36eb0da98021dadea1ae4b4bebdc0432bf3fb73a1ff6",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "fda9571ee79eb1e434901d8b907cdc9b0c31b1f086292fc6802cd931350dfbe0",
+        "lab_hours": 2.0
+      },
+      "harbor_client": {
+        "server_name": "opticslab",
+        "brief_fields": [
+          "lab_hours",
+          "system_prompt",
+          "user_prompt"
+        ],
+        "initialize_sha256": "3b06fa43c0a68631532ad301a719d604408045e9268c2ea0d8277d59131e9051",
+        "tools_list_sha256": "c63a91ab50ff7fc41b04c8c1dc93a403186ebceaac898e76941f6a165be0e56e",
+        "brief_sha256": "a97b97e620e9fff5994d36eb0da98021dadea1ae4b4bebdc0432bf3fb73a1ff6",
+        "tool_count": 13,
+        "system_prompt_sha256": "1acbc7582fdd93067f9ece5734448231fa1e3032167c172671b9dbd08073a3a8",
+        "user_prompt_sha256": "fda9571ee79eb1e434901d8b907cdc9b0c31b1f086292fc6802cd931350dfbe0",
+        "lab_hours": 2.0
+      },
+      "match": true
+    }
+  ]
+}
