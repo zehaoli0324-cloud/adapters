@@ -1,0 +1,86 @@
+{
+  "commit": "feac7e57eba134ff24790f9411c112e12bb8d7de",
+  "harbor": "0.32.0",
+  "task": "t7-01",
+  "kind": "Loopback scripted endpoint, no model or paid parity runs. Test copy sets Docker Compose network_mode none on both services instead of the Harbor egress sidecar.",
+  "cases": {
+    "local-400": "HTTP 400 before submission",
+    "local-429": "HTTP 429 through exhaustion of the upstream HTTP retries",
+    "local-empty": "No submission",
+    "local-double": "Two empty submissions in one turn",
+    "measured-double": "The reference protocol used 11 public instrument calls, then sent the measured submission and an empty duplicate in one turn."
+  },
+  "results": [
+    {
+      "scenario": "measured-double",
+      "trial": "t7-01__qcsjbAa",
+      "exception": null,
+      "reward_valid": true,
+      "submitted": true,
+      "raw_reward": 1.0,
+      "trials_in_mean": 1,
+      "metrics": [
+        {
+          "mean": 1.0
+        }
+      ]
+    },
+    {
+      "scenario": "local-empty",
+      "trial": "t7-01__3gahXAU",
+      "exception": null,
+      "reward_valid": true,
+      "submitted": false,
+      "raw_reward": 0.0,
+      "trials_in_mean": 1,
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ]
+    },
+    {
+      "scenario": "local-400",
+      "trial": "t7-01__3hRThVQ",
+      "exception": "ApiError",
+      "reward_valid": false,
+      "submitted": null,
+      "raw_reward": 0.0,
+      "trials_in_mean": 0,
+      "metrics": []
+    },
+    {
+      "scenario": "local-double",
+      "trial": "t7-01__EhagtnV",
+      "exception": null,
+      "reward_valid": true,
+      "submitted": true,
+      "raw_reward": 0.0,
+      "trials_in_mean": 1,
+      "metrics": [
+        {
+          "mean": 0.0
+        }
+      ]
+    },
+    {
+      "scenario": "local-429",
+      "trial": "t7-01__hpjEXz3",
+      "exception": "ApiRateLimitError",
+      "reward_valid": false,
+      "submitted": null,
+      "raw_reward": 0.0,
+      "trials_in_mean": 0,
+      "metrics": []
+    }
+  ],
+  "measured_verdict": {
+    "claim_calibration": 1.0,
+    "full_calib": true,
+    "hours_used": 4.6,
+    "meets_spec": true,
+    "task_name": "t7-01",
+    "tool_calls": 12,
+    "valid": true
+  }
+}

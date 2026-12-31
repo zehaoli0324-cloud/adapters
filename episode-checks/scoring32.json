@@ -1,0 +1,82 @@
+{
+    "schema_version": 1,
+    "id": "3a0f4366-ff7f-4d78-aa99-315146283f1f",
+    "started_at": "2026-12-31T14:00:57.076064",
+    "updated_at": "2026-12-31T14:01:34.635674",
+    "finished_at": "2026-12-31T14:01:34.635674",
+    "n_total_trials": 4,
+    "stats": {
+        "n_completed_trials": 4,
+        "n_errored_trials": 2,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opticslab-eval__local-400__isolated": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "ApiError": [
+                        "t7-01__3hRThVQ"
+                    ]
+                }
+            },
+            "opticslab-eval__local-429__isolated": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "ApiRateLimitError": [
+                        "t7-01__hpjEXz3"
+                    ]
+                }
+            },
+            "opticslab-eval__local-double__isolated": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "t7-01__EhagtnV"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            },
+            "opticslab-eval__local-empty__isolated": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "t7-01__3gahXAU"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 0,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 0,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "9b058e11-05ff-44af-9087-87fa81e8618d",
+    "started_at": "2026-12-31T14:02:48.823853",
+    "updated_at": "2026-12-31T14:03:01.999704",
+    "finished_at": "2026-12-31T14:03:01.999704",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "opticslab-eval__measured-double__isolated": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "t7-01__qcsjbAa"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 0,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 0,
+        "cost_usd": null
+    }
+}
